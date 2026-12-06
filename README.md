@@ -25,8 +25,8 @@ ruyi-bakery-site/
    - 將所有檔案內的 `8526542xxxx` 及 `852-6542xxxx` 換成你完整的 8 位香港電話號碼（例如 `85265421234`）。
 2. **換上你的自訂網域**
    - 將 `index.html`、`products.html`、`about.html`、`sitemap.xml`、`robots.txt` 中的 `https://yourdomain.com` 換成你的實際網址。
-3. **接駁 Google Tag Manager (GTM) 與 GA4**
-   - 打開 3 個 HTML 檔，取消 `<head>` 及 `<body>` 內的 GTM 註解，並將 `GTM-XXXXXXX` 換成你的 GTM Container ID。
+3. **Google Tag Manager (GTM) 與 GA4**
+   - 3 個 HTML 檔 `<head>` 後方已接駁 `GTM-T759RNT4`。
    - `js/main.js` 已預先寫好 `window.dataLayer.push({ event: 'whatsapp_click', ... })`。於 GTM 後台建立「自訂事件（Custom Event）」觸發條件，事件名稱填寫 `whatsapp_click`，再連接至 GA4 事件代碼即可。
 4. **更改門市地址與蛋糕資料**
    - 3 頁 HTML 互相獨立，想更新文案、價錢或圖片，直接修改對應頁面即可。
