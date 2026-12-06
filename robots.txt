@@ -1,0 +1,7 @@
+# 如意烘焙 Ruyi Bakery — robots.txt
+# 上線前請將 https://yourdomain.com 換成你的自訂網域
+
+User-agent: *
+Allow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
